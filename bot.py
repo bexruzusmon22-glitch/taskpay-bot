@@ -1,4 +1,5 @@
 
+import os
 import sqlite3
 from urllib.parse import quote
 
@@ -19,8 +20,12 @@ from telegram.ext import (
 
 # ================= SOZLAMALAR =================
 
-TOKEN = "BOT_TOKENINGNI_BU_YERGA_QO'Y"
-BOT_USERNAME = "BOT_USERNAMEINGNI_QO'Y"  # @ belgisiz
+TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN") or os.environ.get("BOT_TOKEN")
+
+if not TOKEN:
+    raise ValueError("FadeHost: TELEGRAM_BOT_TOKEN topilmadi!")
+
+BOT_USERNAME = "BOT_USERNAMEINGNI_QOY"  # @ belgisiz
 UZUM_LINK = "UZUM_VIRTUAL_KARTA_LINKI"
 ADMIN_ID = 5369727305
 
