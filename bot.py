@@ -25,8 +25,8 @@ TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN") or os.environ.get("BOT_TOKEN")
 if not TOKEN:
     raise ValueError("FadeHost: TELEGRAM_BOT_TOKEN topilmadi!")
 
-BOT_USERNAME = "BOT_USERNAMEINGNI_QOY"  # @ belgisiz
-UZUM_LINK = "UZUM_VIRTUAL_KARTA_LINKI"
+BOT_USERNAME = "@TaskPayBonusBot"  # @ belgisiz
+UZUM_LINK = "https://b.2u.uz/ref?c=50&a=eTiQF2A69a"
 ADMIN_ID = 5369727305
 
 REFERRAL_REWARD = 100000
